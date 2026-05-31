@@ -1,0 +1,18 @@
+[package]
+name = "derive_math"
+description = "derive macros for mathematical operators"
+keywords = ["derive"]
+categories = ["development-tools"]
+version = "1.0.0"
+edition = "2024"
+readme = "README.md"
+license = "MIT"
+repository = "https://github.com/rjhilden/derive_math"
+
+[lib]
+proc-macro = true
+
+[dependencies]
+proc-macro2 = "1.0.106"
+quote = "1.0.45"
+syn = "2.0.117"
